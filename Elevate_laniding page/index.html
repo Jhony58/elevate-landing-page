@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Elevate is a premium mobile fitness app that helps users build better habits, track workouts, and transform their body and mindset."
+    />
+    <meta name="theme-color" content="#1e8f4f" />
+    <meta property="og:title" content="Elevate — Build Your Best Self" />
+    <meta
+      property="og:description"
+      content="A modern fitness app for disciplined growth, progress tracking, and lasting transformation."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://elevate.example.com" />
+    <title>Elevate — Build Your Best Self</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css?v=3" />
+  </head>
+  <body>
+    <header class="hero-shell">
+      <nav class="topbar container">
+        <a class="brand" href="#home" aria-label="Elevate home">
+          <img src="elevate_icon - Copy.png" alt="Elevate logo" class="brand-logo" />
+        </a>
+        <div class="nav-links">
+          <a href="#features">Features</a>
+          <a href="#how-it-works">How it works</a>
+          <a href="#preview">Preview</a>
+        </div>
+      </nav>
+
+      <section id="home" class="hero container">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Premium fitness for everyday discipline</p>
+          <h1>Build Your Best Self</h1>
+          <p class="lead">
+            Transform your body, build discipline, and achieve your goals with Elevate.
+          </p>
+          <div class="hero-actions">
+            <button class="btn btn-primary" id="waitlist-toggle" type="button">Join Elevate Early Access</button>
+          </div>
+
+          <div class="waitlist-card" id="waitlist-card" hidden>
+            <p class="waitlist-title">Elevate is coming soon</p>
+            <p class="waitlist-copy">
+              Be one of the first people to transform your body, build discipline, and become your best self.
+            </p>
+            <form class="waitlist-form" id="waitlist-form">
+              <input id="waitlist-email" type="email" name="email" placeholder="Enter your email address" required />
+              <button class="btn btn-secondary waitlist-submit" type="submit">Join the list</button>
+            </form>
+            <p class="waitlist-message" id="waitlist-message" role="status" aria-live="polite"></p>
+          </div>
+
+          <ul class="hero-highlights">
+            <li>Personalized plans</li>
+            <li>Progress tracking</li>
+            <li>Daily motivation</li>
+          </ul>
+        </div>
+
+        <div class="hero-visual reveal" aria-label="Elevate app preview illustration">
+          <div class="phone-frame">
+            <div class="phone-screen">
+              <div class="screen-top">
+                <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+              </div>
+              <div class="card card-main">
+                <p class="tiny-label">Today</p>
+                <h3>Strength Flow</h3>
+                <div class="progress-row">
+                  <div class="progress-bar"></div>
+                </div>
+                <p class="screen-text">Consistency streak: 14 days</p>
+              </div>
+              <div class="card card-small">
+                <p class="tiny-label">Motivation</p>
+                <h4>Keep going. Your future self is training now.</h4>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </header>
+
+    <main>
+      <section id="features" class="section container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Features</p>
+          <h2>Everything you need to stay consistent.</h2>
+          <p>
+            Elevate combines structure, accountability, and motivation into one premium experience.
+          </p>
+        </div>
+
+        <div class="card-grid">
+          <article class="feature-card reveal">
+            <h3>Workout Tracking</h3>
+            <p>Log workouts quickly and keep every session visible in one place.</p>
+          </article>
+          <article class="feature-card reveal">
+            <h3>Progress Analytics</h3>
+            <p>See your growth with clear data, trends, and milestones over time.</p>
+          </article>
+          <article class="feature-card reveal">
+            <h3>Daily Challenges</h3>
+            <p>Stay engaged with short challenges that build momentum and confidence.</p>
+          </article>
+          <article class="feature-card reveal">
+            <h3>Habit Building</h3>
+            <p>Create routines that support fitness, focus, and long-term lifestyle change.</p>
+          </article>
+          <article class="feature-card reveal">
+            <h3>Motivation System</h3>
+            <p>Receive uplifting reminders and quotes that reinforce progress after every workout.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="how-it-works" class="section section-alt">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">How it works</p>
+            <h2>From intention to transformation in four steps.</h2>
+          </div>
+
+          <div class="steps-grid">
+            <div class="step-card reveal">
+              <span>01</span>
+              <h3>Choose your goal</h3>
+              <p>Pick a focus area that fits your body, energy, and lifestyle.</p>
+            </div>
+            <div class="step-card reveal">
+              <span>02</span>
+              <h3>Follow your plan</h3>
+              <p>Stay on track with a clear workflow built for consistency and discipline.</p>
+            </div>
+            <div class="step-card reveal">
+              <span>03</span>
+              <h3>Track progress</h3>
+              <p>Capture workouts and note how each step moves you forward.</p>
+            </div>
+            <div class="step-card reveal">
+              <span>04</span>
+              <h3>Become better every day</h3>
+              <p>Turn small wins into lasting habits that change everyday life.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section container">
+        <div class="transformation-grid reveal">
+          <div>
+            <p class="eyebrow">Transformation</p>
+            <h2>It is more than exercise. It is becoming stronger in every way.</h2>
+            <p>
+              Elevate helps users build discipline, confidence, and healthier routines that extend beyond the gym. The goal is not just to look different, but to feel more capable and grounded every day.
+            </p>
+          </div>
+          <div class="quote-box">
+            <p>
+              “The strongest version of you is built through consistency, not perfection.”
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="preview" class="section section-alt">
+        <div class="container preview-layout">
+          <div class="reveal">
+            <p class="eyebrow">App preview</p>
+            <h2>A premium experience designed for modern fitness lifestyles.</h2>
+            <p>
+              From your first workout to your weekly progress review, Elevate brings elegance, clarity, and motivation together in one elegant experience.
+            </p>
+          </div>
+
+          <div class="preview-phones reveal" aria-label="App interface mockups">
+            <div class="phone phone-a">
+              <div class="phone-screen">
+                <div class="screen-top">
+                  <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+                </div>
+                <div class="card card-main">
+                  <p class="tiny-label">Weekly view</p>
+                  <h3>4 workouts</h3>
+                  <div class="progress-row"><div class="progress-bar"></div></div>
+                </div>
+                <div class="card card-small">
+                  <p class="tiny-label">Goal</p>
+                  <h4>Stay consistent this week</h4>
+                </div>
+              </div>
+            </div>
+            <div class="phone phone-b">
+              <div class="phone-screen">
+                <div class="screen-top">
+                  <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+                </div>
+                <div class="card card-main">
+                  <p class="tiny-label">Progress</p>
+                  <h3>+12% strength</h3>
+                  <div class="progress-row"><div class="progress-bar progress-bar-two"></div></div>
+                </div>
+                <div class="card card-small">
+                  <p class="tiny-label">Quote</p>
+                  <h4>Discipline compounds daily</h4>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-content">
+        <div>
+          <a class="brand" href="#home">Elevate</a>
+          <p>Built for people who want to become their strongest self.</p>
+        </div>
+        <div class="footer-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Contact</a>
+          <a href="mailto:support@elevate.app">support@elevate.app</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js?v=2"></script>
+  </body>
+</html>
