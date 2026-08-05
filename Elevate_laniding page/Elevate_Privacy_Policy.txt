@@ -1,0 +1,84 @@
+Elevate Privacy Policy
+Effective Date: 03-08-2026
+
+Welcome to Elevate ("we", "our", or "the app"). Elevate is a fitness and personal improvement application designed to help users track workouts, build healthy habits, and monitor their progress.
+
+This Privacy Policy explains how we collect, use, and protect your information when you use Elevate.
+
+1. Information We Collect
+
+Account Information
+When you create an account, we may collect:
+- Name or username
+- Email address
+- Account login information
+
+Fitness Information
+To provide workout tracking features, we may collect:
+- Workout history
+- Exercise records
+- Sets, repetitions, and weights
+- Fitness goals
+- Progress information
+
+Device and Usage Information
+We may collect:
+- Device type and operating system
+- App version
+- Crash reports
+- App usage information to improve performance
+
+Advertising Information
+If Elevate uses advertisements, third-party advertising partners may collect information such as:
+- Advertising identifiers
+- Ad interactions
+- General device information used for displaying relevant ads
+
+2. How We Use Your Information
+
+We use collected information to:
+- Provide and improve Elevate services
+- Save and synchronize your fitness progress
+- Personalize your workout experience
+- Provide reminders and notifications
+- Improve app performance and security
+- Provide premium features
+- Display advertisements where applicable
+
+3. Data Security
+
+We take reasonable measures to protect user information from unauthorized access, loss, or misuse. However, no online service can guarantee complete security.
+
+4. Data Sharing
+
+We do not sell your personal fitness information. We may share limited information with trusted service providers that help us operate Elevate, such as:
+- Cloud storage providers
+- Analytics providers
+- Advertising partners
+- Payment providers
+
+These services process information according to their own privacy policies.
+
+5. Your Rights
+
+You may have the right to:
+- Access your personal information
+- Request correction of inaccurate information
+- Request deletion of your account and associated data
+
+To request data deletion, contact: elevatesupport21@gmail.com
+You can also delete your account directly from the profile screen within the app at any time.
+
+6. Children's Privacy
+
+Elevate is not intended for children under the minimum age required by applicable laws without parental permission.
+
+7. Changes to This Policy
+
+We may update this Privacy Policy from time to time. Any changes will be posted inside the app or on our website.
+
+8. Contact Us
+
+If you have questions about this Privacy Policy, contact:
+Email: elevatesupport21@gmail.com
+Company: Elevate
